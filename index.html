@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phone Focus Privacy Policy</title>
+  <style>
+    :root { color-scheme: light; }
+    body {
+      margin: 0;
+      background: #f6f6f6;
+      color: #111111;
+      font: 18px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    main {
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+      background: #ffffff;
+    }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 0.4rem; }
+    h2 { font-size: 1.25rem; margin: 2rem 0 0.6rem; }
+    p, li { margin: 0 0 0.8rem; }
+    ul { padding-left: 1.2rem; }
+    .meta { color: #444; margin-bottom: 1.5rem; }
+    a { color: #0b57d0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Phone Focus Privacy Policy</h1>
+    <p class="meta">Last updated: 27 November 2026</p>
+    <p>Phone Focus is a personal focus app for Android. It is built and operated by Robert Watkin as an independent developer. This policy applies to the Phone Focus Android app distributed on Google Play.</p>
+
+    <h2>Plain summary</h2>
+    <ul>
+      <li>No accounts and no sign-up.</li>
+      <li>No servers run by Phone Focus. The app has no internet permission.</li>
+      <li>Settings, your allow list, schedules, challenge choices, and session state stay on your device.</li>
+      <li>No ads, no analytics, and no crash-reporting or telemetry SDKs.</li>
+      <li>Optional Phone Focus Pro uses Google Play Billing. Google processes the payment under Google's terms. Phone Focus only stores on your device whether Pro is active.</li>
+    </ul>
+
+    <h2>What stays on your device</h2>
+    <p>The following are stored only in app-private storage on your device, and are never transmitted by Phone Focus:</p>
+    <ul>
+      <li>Your allow list and any per-app daily limits you set</li>
+      <li>Your session duration preferences, weekly schedule, and always-on preference</li>
+      <li>Your challenge settings (whether Wait, Typing, or Maths is on, and how they are configured)</li>
+      <li>Whether Strict mode is turned on in the app</li>
+      <li>A local flag that a Google Play Pro subscription is active, updated only after a successful Play Billing purchase query</li>
+      <li>Onboarding and permission-help state</li>
+    </ul>
+    <p>Uninstalling Phone Focus removes all of the above from your device. There is no Phone Focus account and no copy on a Phone Focus server to delete. To stop a Pro subscription, cancel it in Google Play.</p>
+
+    <h2>What Phone Focus does during a session</h2>
+    <p>When you start a session, Phone Focus shows a session screen and, if you have granted Usage access, checks which app is in the foreground so it can bring you back if you open an app that is not allowed. If you have granted Display over other apps (shown in the app as Return to focus), Phone Focus uses that permission only as Android's documented way to reopen the session screen from the background. It never draws a window over other apps.</p>
+    <p>Phone, Messages, and emergency calls are not blocked.</p>
+
+    <h2>Optional Strict mode</h2>
+    <p>Strict mode is off by default and is optional. It can only be turned on in Settings when no session is running, after an in-app disclosure with Agree and Decline. If you agree, Android's Accessibility settings open so you can turn on "Phone Focus Strict mode".</p>
+    <p>The Accessibility service is not an accessibility tool for people with disabilities. It is used only while a session you started is running. It looks at window types, bounds, and package names to see which app owns each window, so it can close picture-in-picture windows from apps you have not allowed, return you to the session screen from the home screen, recents, or a blocked app, and collapse the notification shade. It does not read what you type or what is shown inside apps. Nothing from the service is collected, stored, or shared. Phone, Messages, and emergency calls are never touched. You can turn Strict mode off in Phone Focus Settings, or turn off "Phone Focus Strict mode" in Android Settings, then Accessibility.</p>
+
+    <h2>What we do not do</h2>
+    <ul>
+      <li>We do not collect your name, email, phone number, IP address, device identifier, or location.</li>
+      <li>We do not collect or transmit a list of the apps you use, the contents of those apps, or Usage access data off your device.</li>
+      <li>We do not use analytics, crash reporters, advertising SDKs, or telemetry.</li>
+      <li>We do not share, sell, or rent personal data (Phone Focus does not collect a data store off the device).</li>
+    </ul>
+
+    <h2>Permissions explained</h2>
+    <ul>
+      <li>Usage access: to see which app is in the foreground during a session, so Phone Focus can bring you back.</li>
+      <li>Display over other apps (Return to focus): to reopen the session screen from the background. No overlay is drawn.</li>
+      <li>Notifications: to show that a session is running, and to warn you if a needed permission is missing.</li>
+      <li>Exact alarms and boot completed: to start and end scheduled sessions on time, and to restore a session after a reboot.</li>
+      <li>Foreground service (special use): to keep a session you started running and to return you to the session screen.</li>
+      <li>Wake lock: to let those session alarms and the session service run reliably.</li>
+      <li>Accessibility (optional Strict mode): described above.</li>
+      <li>Phone Focus does not have the internet or network-state permissions. Google Play Billing talks to the Play Store app on the device. Card numbers and payment details are collected by Google Play, not by Phone Focus.</li>
+    </ul>
+
+    <h2>Google Play Billing</h2>
+    <p>If you start the 7-day free trial or subscribe to Phone Focus Pro, Google Play processes the purchase. Phone Focus queries Play Billing on the device to see whether the subscription is active, acknowledges the purchase, and stores a yes/no flag in app-private storage. Phone Focus does not receive or store your payment card details.</p>
+
+    <h2>Children</h2>
+    <p>Phone Focus is intended for users aged 18 and over. We do not knowingly collect any data from anyone, including children.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the updated version will be posted with a new "Last updated" date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions or concerns: <a href="mailto:robert.watkin.software@gmail.com">robert.watkin.software@gmail.com</a></p>
+  </main>
+</body>
+</html>
