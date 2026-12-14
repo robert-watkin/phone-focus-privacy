@@ -29,7 +29,7 @@
 <body>
   <main>
     <h1>Phone Focus Privacy Policy</h1>
-    <p class="meta">Last updated: 11 December 2026</p>
+    <p class="meta">Last updated: 14 December 2026</p>
     <p>Phone Focus is a personal focus app for Android. It is built and operated by Robert Watkin as an independent developer. This policy applies to the Phone Focus Android app distributed on Google Play.</p>
 
     <h2>Plain summary</h2>
@@ -58,8 +58,8 @@
     <p>Phone, Messages, and emergency calls are not blocked.</p>
 
     <h2>Optional Strict mode</h2>
-    <p>Strict mode is off by default and is optional. It can only be turned on in Settings when no session is running, after an in-app disclosure with Agree and Decline. If you agree, Android's Accessibility settings open so you can turn on "Phone Focus Strict mode".</p>
-    <p>The Accessibility service is not an accessibility tool for people with disabilities. It is used only while a session you started is running. It looks at window types, bounds, and package names to see which app owns each window, so it can close picture-in-picture windows from apps you have not allowed, return you to the session screen from the home screen, recents, or a blocked app, and collapse the notification shade. It does not read what you type or what is shown inside apps. Nothing from the service is collected, stored, or shared. Phone, Messages, and emergency calls are never touched. You can turn Strict mode off in Phone Focus Settings, or turn off "Phone Focus Strict mode" in Android Settings, then Accessibility.</p>
+    <p>Strict mode is off by default and is optional. Phone Focus uses Android's AccessibilityService API only for Strict mode. Every time before Phone Focus turns Strict mode on or opens Android's Accessibility settings, it shows an in-app prominent disclosure that explains what is accessed and why, with an "Agree and continue" button and a "No thanks" button. If you tap No thanks, Accessibility settings do not open and you can keep using Phone Focus without Strict mode. If you agree, Android's Accessibility settings open so you can turn on "Phone Focus Strict mode".</p>
+    <p>The Accessibility service is not an accessibility tool for people with disabilities. It is used only while a focus session you started is running. It sees which windows are on screen and which app (package name) each one belongs to, including picture-in-picture windows, the home screen, recents, and the notification shade, and to close a picture-in-picture window it looks for that window's Close control. It uses this only to block apps you have not approved during your focus sessions: it closes their picture-in-picture windows, returns you to the session screen from a blocked app, the home screen, or recents, and collapses the notification shade. It does not read what you type or the content of other apps. This data is not collected, stored, sent off your device, or shared with anyone. Phone, Messages, and emergency calls are never blocked or closed. You can turn Strict mode off in Phone Focus Settings when no session is running, or turn off "Phone Focus Strict mode" in Android Settings, then Accessibility.</p>
 
     <h2>What we do not do</h2>
     <ul>
